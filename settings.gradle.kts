@@ -1,0 +1,1 @@
+rootProject.name = "quarkus-3.36.1-gradle-no-process-bug"

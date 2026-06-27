@@ -1,0 +1,1 @@
+./gradlew wrapper --gradle-version 9.6.1 --distribution-type all

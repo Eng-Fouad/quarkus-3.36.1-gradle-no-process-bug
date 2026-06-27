@@ -1,0 +1,9 @@
+[versions]
+quarkus        = "3.36.1"
+
+[plugins]
+quarkus        = { id = "io.quarkus", version.ref = "quarkus" }
+
+[libraries]
+quarkus-bom    = { group = "io.quarkus", name = "quarkus-bom", version.ref = "quarkus" }
+quarkus-arc    = { group = "io.quarkus", name = "quarkus-arc" }
